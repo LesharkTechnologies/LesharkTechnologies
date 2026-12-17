@@ -1,287 +1,59 @@
 
-# 👋 Hello, I'm Collins Muthomi Micheni
+# 👋 Hi, I'm Collins Muthomi Micheni
 
-**Software Engineer | Backend Developer | DevOps | System Architecture**
+**Software Engineer | Computer Scientist | AI & Robotics Enthusiast**
 
 🎓 Bachelor of Science in Computer Science — Machakos University  
 🏢 Founder of Leshark Technologies  
-🚀 Creator of ISPilo  
 📍 Machakos, Kenya  
 
-*Building scalable software, reliable infrastructure, and innovative digital solutions that solve real-world problems.*
+Passionate about building scalable software, intelligent systems, and reliable digital infrastructure.
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Computer Science graduate and Software Engineer with a strong interest in backend engineering, distributed systems, database management, cloud infrastructure, and scalable application architecture.
-
-Through **Leshark Technologies**, I develop software products and digital platforms designed to address real-world challenges and improve operational efficiency.
-
-- Developing scalable backend applications and RESTful APIs.
-- Building cross-platform mobile, desktop, and web applications.
-- Designing distributed systems and microservice architectures.
-- Managing databases, Linux servers, and cloud infrastructure.
-- Developing real-time communication and event-driven systems.
-- Working with network infrastructure and ISP management technologies.
-- Exploring Artificial Intelligence, Data Engineering, and automation.
-- Open to professional opportunities, collaborations, and open-source contributions.
+- Backend Engineering & Software Development.
+- Distributed Systems & System Architecture.
+- Artificial Intelligence & Robotics.
+- Database Administration & Data Engineering.
+- Cloud Computing & DevOps.
+- Network Engineering & Cybersecurity.
 
 ---
 
-## 🎓 Education
+## 🛠️ Technologies & Tools
 
-### Machakos University
-
-**Bachelor of Science in Computer Science**
-
-- Second Class Honours (Upper Division)
-- Graduated: November 2026
-- Location: Kenya
-
-### Academic & Professional Interests
-
-- Software Engineering
-- Distributed Systems
-- System Architecture and Design
-- Database Administration
-- Cloud Computing
-- DevOps Engineering
-- Artificial Intelligence
-- Data Engineering
-- Computer Networks
-- Cybersecurity
-
----
-
-## 🛠️ Technical Skills & Technologies
-
-### Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-
-### Frameworks & Runtime Environments
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter_4-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Databases & Data Management
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Backend & System Architecture
-
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-326CE5?style=for-the-badge)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-### DevOps & Cloud Infrastructure
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-
-### Networking & Infrastructure
-
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge)
-![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)
-![FTTH](https://img.shields.io/badge/FTTH-00897B?style=for-the-badge)
-![PPPoE](https://img.shields.io/badge/PPPoE-455A64?style=for-the-badge)
-![VLAN](https://img.shields.io/badge/VLAN-673AB7?style=for-the-badge)
-
----
-
-## 💼 Professional Experience
-
-### Founder & Software Engineer — Leshark Technologies
-
-Developing innovative software products, backend services, mobile applications, and scalable digital platforms.
-
-**Key areas:**
-
-- Software architecture and system design.
-- Backend engineering and API development.
-- Cross-platform application development.
-- Database design and optimization.
-- Cloud infrastructure and server administration.
-- Application security and access control.
-- Software deployment and maintenance.
-- Product development and technical innovation.
-
-### Software Engineering & Networking Intern — Vintex Technologies
-
-**May 2025 – September 2025**
-
-- Software development and application support.
-- Financial technology and loan management applications.
-- Website development and maintenance.
-- Network infrastructure configuration and troubleshooting.
-- Database management and technical support.
-
-### Computer Lab Technician
-
-**May 2023 – September 2023**
-
-- Computer hardware and software maintenance.
-- Network connectivity troubleshooting.
-- Operating system installation and configuration.
-- End-user technical support.
-- Computer laboratory administration.
-
----
-
-## 🏢 Leshark Technologies
-
-**Software Engineering & Technology Innovation**
-
-Leshark Technologies is a software company focused on developing practical, scalable, secure, and innovative digital products.
-
-### Core Focus
-
-- Enterprise Software Development
-- Backend Systems and APIs
-- Mobile and Web Applications
-- Distributed System Architecture
-- Database-Driven Applications
-- Cloud-Native Software Solutions
-- Business Process Automation
-- Digital Platforms and Marketplaces
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌐 ISPilo
-
-**Digital Technology Platform for the Internet Service Industry**
-
-ISPilo is a digital platform designed to connect internet service providers, technicians, customers, and technology professionals within a unified ecosystem.
-
-#### Core Features
-
-- ISP and technician discovery.
-- Internet service installation requests.
-- Professional networking and social discussions.
-- Marketplace for networking products and services.
-- Technical knowledge-sharing and community discussions.
-- Real-time messaging and notifications.
-- ISP billing system discovery.
-- Location-based service matching.
-
-**Technologies:** Go, Java, Spring Boot, Flutter, PostgreSQL, Redis, WebSockets.
-
-🌍 Website: [ispilo.co.ke](https://ispilo.co.ke)
-
----
-
-### ⚡ ISPilo Lite
-
-**High-Performance Backend & Geospatial Service Platform**
-
-A Go-based platform designed to support internet service discovery, installation requests, technician matching, and scalable backend operations.
-
-#### Core Technologies
-
-- Go and Gin
-- PostgreSQL and PostGIS
-- Redis
-- RESTful APIs
-- Geospatial Queries
-- WebSockets
-- Prometheus
-- Cloudflare R2
-- Cloudflare Workers
-- Flutter
-
-#### Engineering Focus
-
-- High-performance backend services.
-- Location-based service discovery.
-- Secure authentication and authorization.
-- Efficient database operations.
-- Protected media delivery.
-- Scalable system architecture.
-
----
-
-### 💳 Homebits Billing System
-
-**Internet Billing & Service Management**
-
-A hosted billing platform designed to support internet service operations, customer management, subscription management, and network access control.
-
-#### Core Features
-
-- Customer account management.
-- Internet subscription management.
-- Hotspot and PPPoE management.
-- Payment integration.
-- Automated service activation.
-- MikroTik integration.
-- Internet package management.
-
-🌐 Platform: [billing.ispilo.co.ke](https://billing.ispilo.co.ke)
-
----
-
-### 🔧 ISPilo Universal Fiber Toolkit
-
-**Multi-Vendor Fiber Device Management Software**
-
-An upcoming desktop application focused on authorized fiber device configuration analysis, diagnostics, configuration recovery, provisioning, and backup management.
-
-#### Planned Features
-
-- GPON, EPON and XPON device support.
-- Multi-vendor compatibility.
-- Device configuration analysis.
-- Authorized configuration and credential recovery.
-- Network diagnostics.
-- Configuration backup and restoration.
-- Offline-first architecture.
-- Expandable vendor compatibility modules.
-
-**Planned Technologies:** Go and Flutter.
-
-**Status:** Research & Planning
-
----
-
-## 🏗️ System Design & Engineering Interests
-
-| Engineering Area | Focus |
+| Project | Description |
 |---|---|
-| Backend Engineering | APIs, business logic and backend services |
-| Distributed Systems | Scalability, service communication and reliability |
-| Database Engineering | Indexing, optimization and data integrity |
-| DevOps | Deployment, automation and infrastructure management |
-| System Architecture | High availability and fault tolerance |
-| Application Security | Authentication, authorization and data protection |
-| Cloud Infrastructure | Object storage, caching and server management |
-| Real-Time Systems | WebSockets and event-driven communication |
-| Network Engineering | Routing, FTTH, VLANs and ISP infrastructure |
-| Data Engineering | Data processing, storage and analytics |
+| [ISPilo](https://ispilo.co.ke) | Digital ecosystem connecting ISPs, technicians and customers. |
+| ISPilo Lite | Scalable Go backend and geospatial service platform. |
+| [Homebits Billing](https://billing.ispilo.co.ke) | Internet billing and subscriber management. |
+| ISPilo Universal Fiber Toolkit | Upcoming multi-vendor fiber device management software. |
 
 ---
 
@@ -292,7 +64,8 @@ An upcoming desktop application focused on authorized fiber device configuration
 - Docker and Kubernetes.
 - Database replication and horizontal scaling.
 - High-availability infrastructure.
-- Artificial Intelligence integration.
+- Artificial Intelligence and Machine Learning.
+- Robotics and intelligent automation.
 - Data pipelines and analytics.
 - Advanced cybersecurity and system auditing.
 - Infrastructure automation.
@@ -339,6 +112,8 @@ I am open to opportunities and collaborations in:
 - Database Administration
 - System Architecture
 - Cloud Infrastructure
+- Artificial Intelligence & Robotics
+- Data Engineering
 - Network Engineering
 - IT Infrastructure Management
 - Open-Source Development
@@ -383,7 +158,7 @@ Founder & Software Engineer — Leshark Technologies
 </p>
 
 <p align="center">
-  Software Engineer | Founder | Technology Innovator
+  Computer Scientist | Software Engineer | Technology Innovator
 </p>
 
 <p align="center">
